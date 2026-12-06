@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 
 magick -size "$6" -background "$7" -fill "#1f2328" -font "$2" -pointsize "$4" -gravity "$5" label:"$1" imgs/litemode"$3".png
 
