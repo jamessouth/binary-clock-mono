@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+
+fonts=("aa")
+mapfile -t -O 1 fonts < <(magick -list font | awk '/Font: Binary/ {print $NF}')
+
+args=(-size 530x1 xc:"$1" -background none -fill "$1" -pointsize 26)
+chars=("0" "1" "2" "3" "4" "5" "6" "7" "8" "9" ":")
+
+for row in "${fonts[@]}"; do
+  if [[ "$row" == aa ]]; then
+    row="Gruppo"
+    dispname="Font"
+    sp=74
+    bw=2
+  else
+    varname="${row#*-*-*-}"
+    dispname="${varname/-/ }"
+    sp=6
+    bw=1
+  fi
+
+  args+=(
+    '('
+      -size 1x26 xc:"$1"
+      -size "${sp}x26" xc:none
+      '(' -size $((198-sp))x26 -font Gruppo -gravity west "label: $dispname" ')'
+      -size 1x26 xc:"$1"
+  )
+
+  for char in "${chars[@]}"; do
+    args+=(
+      '(' -size 29x26 -font "$row" -gravity center label:"$char" ')'
+      -size 1x26 xc:"$1"
+    )
+  done
+
+  args+=(
+      +append
+    ')'
+    -size "530x${bw}" xc:"$1"
+  )
+done
+
+args+=(-background none -append "imgs/${2}modefonttable.png")
+magick "${args[@]}"
+
