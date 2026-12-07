@@ -35,7 +35,7 @@ This repo is a family of monospace fonts that represent numbers as columns of do
 
 |Font Table|Running Clock|
 |:-:|:-:|
-|<picture><source media="(prefers-color-scheme: dark)" srcset="imgs/darkmodefonttable.png"><img alt="table of fonts" src="imgs/litemodefonttable.png"></picture>|<img alt="running clock" src="imgs/vid.gif">|
+|<picture><source media="(prefers-color-scheme: dark)" srcset="imgs/darkmodefonttable.png"><img alt="table of fonts" src="imgs/litemodefonttable.png"></picture>|<img alt="running clock" src="imgs/clock.gif">|
 
 <p>&nbsp;</p>
 
@@ -46,6 +46,7 @@ This repo is a family of monospace fonts that represent numbers as columns of do
     </picture>
 </div>
 
-Install [from the AUR](https://aur.archlinux.org/packages/ttf-binary-clock-mono) or download the tar from the [releases page](https://github.com/jamessouth/binary-clock-mono/releases). Unpack the ttf files and the license to where you keep your fonts and licenses, respectively. Update as necessary.
+* install [from the AUR](https://aur.archlinux.org/packages/ttf-binary-clock-mono), or
+* download the tar from the [releases page](https://github.com/jamessouth/binary-clock-mono/releases), unpack the ttf files and the license to where you keep your fonts and licenses, respectively, and update as necessary
 
 <p>&nbsp;</p>
