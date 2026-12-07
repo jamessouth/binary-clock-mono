@@ -1,1 +1,4 @@
 sfd/*.sfd linguist-detectable
+makeimgs -linguist-detectable
+createfonttable -linguist-detectable
+PKGBUILD -linguist-detectable
