@@ -8,9 +8,9 @@
 <p>&nbsp;</p>
 
 <div align="center">
-    <a href="https://fontforge.org/en-US/"><img alt="FontForge" src="https://img.shields.io/badge/Made%20with-FontForge-%23f2712b?style=flat&logo=fontforge"></a>
-    <a href="https://aur.archlinux.org/packages/ttf-binary-clock-mono"><img alt="AUR Version" src="https://img.shields.io/aur/version/ttf-binary-clock-mono?style=flat&logo=archlinux&logoColor=%231793D1&logoSize=auto&label=AUR&color=%231793D1&cacheSeconds=900"></a>
-    <a href="https://github.com/jamessouth/binary-clock-mono/actions"><img alt="GitHub Actions Workflow Status" src="https://img.shields.io/github/actions/workflow/status/jamessouth/binary-clock-mono/release_publish.yml?style=flat&logo=github&logoColor=%233e000c&logoSize=auto&label=Release%20and%20publish&color=%233e000c&cacheSeconds=900"></a>
+    <a href="https://fontforge.org/en-US/"><img alt="FontForge" src="https://img.shields.io/badge/Made%20with-FontForge-%23f2712b?style=for-the-badge&logo=fontforge"></a>
+    <a href="https://aur.archlinux.org/packages/ttf-binary-clock-mono"><img alt="AUR Version" src="https://img.shields.io/aur/version/ttf-binary-clock-mono?style=for-the-badge&logo=archlinux&logoColor=%231793D1&logoSize=auto&label=AUR&color=%231793D1"></a>
+    <a href="https://github.com/jamessouth/binary-clock-mono/actions"><img alt="GitHub Actions Workflow Status" src="https://img.shields.io/github/actions/workflow/status/jamessouth/binary-clock-mono/release_publish.yml?style=for-the-badge&logo=github&logoColor=%233e000c&logoSize=auto&label=Release%20and%20publish&color=%233e000c"></a>
 </div>
 
 <p>&nbsp;</p>
